@@ -6,12 +6,12 @@ from datetime import datetime
 # Jeśli testujesz na komputerze, wklej link bezpośrednio w cudzysłów poniżej.
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 
-ORIGIN = "KRK"          # Kod IATA lotniska wylotu (np. KRK, WAW, GDN)
-DESTINATION = "CIA"     # Kod IATA lotniska powrotu (np. CIA, BGY, STN)
-OUT_DATE = "2026-08-01" # Format: YYYY-MM-DD
-IN_DATE = "2026-08-04"  # Format: YYYY-MM-DD
-ADULTS = 2              # Liczba dorosłych
-TARGET_PRICE = 1050     # Maksymalna cena łączna w PLN za WSZYSTKICH pasażerów
+ORIGIN = "KTW"          # Kod IATA lotniska wylotu (Katowice)
+DESTINATION = "ATH"     # Kod IATA lotniska powrotu (Ateny)
+OUT_DATE = "2027-03-05" # Format: YYYY-MM-DD (pt. 5 mar)
+IN_DATE = "2027-03-07"  # Format: YYYY-MM-DD (niedz. 7 mar)
+ADULTS = 4              # Liczba dorosłych
+TARGET_PRICE = 5000     # Wysoki próg testowy (zmień później na docelowy budżet w PLN za 4 os.)
 
 BOOKING_URL = (
     f"https://www.ryanair.com/pl/pl/trip/flights/select?"
