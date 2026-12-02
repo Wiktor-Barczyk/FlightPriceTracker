@@ -3,7 +3,7 @@ name: Ryanair Price Check
 on:
   schedule:
     # Uruchamia się równo co godzinę (o pełnych godzinach UTC)
-    - cron: '0 * * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch: # Pozwala też uruchomić skrypt ręcznie jednym kliknięciem
 
 jobs:
