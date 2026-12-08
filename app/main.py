@@ -1,6 +1,10 @@
 from fastapi import FastAPI
+from app.logger import get_logger
 from app.routes import home, flights
 from version import __version__
+
+logger = get_logger()
+logger.info("Uruchamianie FlightPriceTracker API")
 
 app = FastAPI(
     title="FlightPriceTracker API",
