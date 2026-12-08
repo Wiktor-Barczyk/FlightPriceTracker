@@ -1,7 +1,10 @@
 from fastapi import APIRouter
+from app.logger import get_logger
+
+logger = get_logger("flights")
+logger.info("Sprawdzam ceny lotów")
 
 router = APIRouter()
-
 
 @router.get("/flights")
 def get_flights():
